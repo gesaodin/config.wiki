@@ -1,9 +1,11 @@
-Para instalar Sandra Server Enterprise, versiones bajo linux como Fedora, CentOS, Redhat
-
-## Curl
+Sandra Server Enterprise, versiones bajo linux: Fedora 30+, CentOS 7+, Redhat
 
 ```sh 
-curl --proto '=https' --tlsv1.2 -sSf --insecure -O https://code-epic.com/sandra-enterprise/install.sh && chmod +x install.sh && sudo ./install.sh
+# Instalacion desde script como root
+# @author crash.madover@gmail.com
+curl --proto '=https' --tlsv1.2 -sSf --insecure -O https://code-epic.com/sandra-enterprise/install.sh
+chmod +x install.sh
+sudo ./install.sh
 ```
 
 
@@ -13,9 +15,19 @@ curl --proto '=https' --tlsv1.2 -sSf --insecure -O https://code-epic.com/sandra-
 Una base de datos se encarga no solo de almacenar datos, sino también de conectarlos entre sí en una unidad lógica. En términos generales, una base de datos es un conjunto de datos estructurados que pertenecen a un mismo contexto y, en cuanto a su función, se utiliza para administrar de forma electrónica grandes cantidades de información.
 
 
-### MongoDB
+## MongoDB
+Requiere tener instalada las [MongoDB-Tools](https://www.mongodb.com/try/download/database-tools)
+para restaurar la informacion de base
 
-### Mysql Server
+```sh
+
+curl --proto '=https' --tlsv1.2 -sSf --insecure -O https://code-epic.com/sandra-enterprise/db/sse.x64-86.tgz
+tar xvf sse.x64-86.tgz
+mongorestore --db code-epic dump/code-epic
+
+```
+## Mysql Server
+Esquemas de seguridad 
 
 
 
