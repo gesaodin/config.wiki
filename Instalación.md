@@ -2,9 +2,9 @@ Para instalar Sandra Server Enterprise, versiones bajo linux como Fedora, CentOS
 
 ## Curl
 
-`curl --proto '=https' --tlsv1.2 -sSf --insecure -O https://code-epic.com/sandra-enterprise/install.sh
-chmod +x install.sh
-sudo ./install.sh`
+```sh 
+curl --proto '=https' --tlsv1.2 -sSf --insecure -O https://code-epic.com/sandra-enterprise/install.sh && chmod +x install.sh && sudo ./install.sh
+```
 
 
 ***
