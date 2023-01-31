@@ -1,4 +1,3 @@
-# Introduccion
 
 **Sandra Server** es una plataforma para arquitecturas empresariales que estará operativa para su organización ampliando la relación entre sistemas de diferentes naturaleza, así como la colaboración entre sus tecnologías adyacentes que nunca fueron tan importantes como lo son hoy en día, también cuenta con capacidades comunes compartidas para todos los productos, como el registro integrado, la gestión de usuarios, el transportes de información, **la seguridad,** los registro persistentes, la agrupación de servicios y respaldo, la generación de su propio caché, la coordinación y un marco de interfaz gráfica de usuario donde podrá gestionar toda las actividades de administración.
 
@@ -11,11 +10,11 @@ El crecimiento y las nuevas tecnologías siempre nos hablan de la importancia de
 Desde el enfoque de la seguridad ofrece canalizar los diferentes accesos entre los sistemas brindando un mayor control y monitoreo sobre la red y los sistemas
   
 
-# Alcance
+### Alcance
 
 Es una herramienta capaz de integrar programadores, técnicos e ingenieros en la creación de software, abarcando los diferentes ambientes que existen en el ciclo del desarrollo de los sistemas.
 
-# Funcionalidad
+### Funcionalidad
 
 Sandra Server conecta distintas arquitecturas de aplicaciones permitiendo compatibilizar esas estructuras, así logra ofrecer métodos en los diferentes ámbitos de conexión como son los entornos de: desarrollo, calidad y producción implantado un nuevo escenario para pruebas de integridad transfiriendo datos de una aplicación a otra del mismo modo entre archivos y/o base de datos.
 
